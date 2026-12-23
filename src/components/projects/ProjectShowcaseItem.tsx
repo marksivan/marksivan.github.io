@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ExternalLink } from 'lucide-react'
 import type { Project } from '@/types'
+import { projects } from '@/data/projects'
 import { brandIcons } from '@/lib/skillIcons'
 import { BrandLogo } from '@/components/ui/SkillIcon'
 import { SkillIcon } from '@/components/ui/SkillIcon'
@@ -23,7 +24,8 @@ interface ProjectShowcaseItemProps {
 
 export function ProjectShowcaseItem({ project, index, compact = false }: ProjectShowcaseItemProps) {
   const reduced = useReducedMotion()
-  const isReversed = project.layout === 'right'
+  const position = projects.findIndex((item) => item.id === project.id)
+  const isReversed = (position === -1 ? index : position) % 2 === 0
   const imageOnLeft = isReversed
   const hingeOrigin = imageOnLeft ? 'left center' : 'right center'
   const hoverRotateY = imageOnLeft ? 10 : -10
