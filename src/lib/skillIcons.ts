@@ -22,6 +22,7 @@ import {
   siMeta,
   siWhatsapp,
   siNextdotjs,
+  siGithubactions,
 } from 'simple-icons'
 
 const icons: Record<string, SimpleIcon> = {
@@ -45,6 +46,7 @@ const icons: Record<string, SimpleIcon> = {
   Prisma: siPrisma,
   Kotlin: siKotlin,
   Android: siAndroid,
+  'GitHub Actions': siGithubactions,
 }
 
 export function getSkillIcon(name: string): SimpleIcon | null {

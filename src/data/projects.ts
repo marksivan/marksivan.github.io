@@ -71,6 +71,42 @@ export const projects: Project[] = [
     },
   },
   {
+    id: 'williams-course-finder',
+    slug: 'williams-course-finder',
+    category: 'Education · Course Planning',
+    title: 'Williams Course Finder: availability-based course discovery',
+    description:
+      'A course discovery platform that helps Williams College students find courses that fit their schedules, academic requirements, and personal availability.',
+    highlights: [
+      'Matches 2,000+ course sections against student availability',
+      'Supports calendar imports, conflict detection, and academic filters',
+      'Automatically refreshes course data through a scheduled scraping and validation pipeline',
+    ],
+    featured: true,
+    technologies: ['React', 'TypeScript', 'Python', 'GitHub Actions'],
+    links: [
+      { type: 'github', label: 'Repository', href: 'https://github.com/marksivan/williams-course-finder' },
+      { type: 'live', label: 'Live demo', href: 'https://marksivan.github.io/williams-course-finder/' },
+    ],
+    visual: 'trivia',
+    screenshot: '/images/projects/williams-course-finder.jpg',
+    imageHref: 'https://marksivan.github.io/williams-course-finder/',
+    layout: 'right',
+    caseStudy: {
+      overview:
+        'Williams Course Finder is a course discovery platform that helps Williams College students find courses that fit their schedules, academic requirements, and personal availability.',
+      problem:
+        'Students need a faster way to find Williams College courses that fit their schedules, academic requirements, and personal availability.',
+      role: 'Designed and built the course discovery platform, including matching, filters, and the scheduled data refresh pipeline.',
+      approach:
+        'Matches 2,000+ course sections against student availability, supports calendar imports, conflict detection, and academic filters, and automatically refreshes course data through a scheduled scraping and validation pipeline.',
+      challenges:
+        'Keeping availability matching, calendar imports, academic filters, and course data refresh consistent for students planning a semester.',
+      outcome:
+        'A live course finder where students can discover courses that fit availability and academic requirements.',
+    },
+  },
+  {
     id: 'smart-clerk',
     slug: 'smart-clerking-assistant',
     category: 'Clinical Workflow · Prototype',
